@@ -9,4 +9,4 @@ Mantichor blockchain adapter(s) are the connections to the blockchain. They prov
 * [Adapter for Tezos](https://github.com/bptlab/mantichor-tezos)
 * [Adapter for Corda](https://github.com/bptlab/mantichor-corda)
 
-The [Mantichor share server]() is responsible for exchanging choreography models and execution instances between participants. It provides a rest API to push models to the server and distribute them to other clients.
+The [Mantichor share server](https://github.com/bptlab/mantichor-share) is responsible for exchanging choreography models and execution instances between participants. It provides a rest API to push models to the server and distribute them to other clients.
