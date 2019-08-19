@@ -1,9 +1,9 @@
-[Home](/)
+[Home](https://github.com/bptlab/mantichor-frontend/wiki)
 
-[Deployment](/deployment)
+[Deployment](https://github.com/bptlab/mantichor-frontend/wiki/Deployment)
 
 ***
 
 Development
 
-[Tools](/tools)
+[Tools](https://github.com/bptlab/mantichor-frontend/wiki/Tools)
