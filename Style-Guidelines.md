@@ -1,0 +1,1 @@
+Typescript based Mantichor repositories are following [style guidelines and coding conventions](https://basarat.gitbooks.io/typescript/content/docs/styleguide/styleguide.html) from [Typescript Deep Dive](https://basarat.gitbooks.io/typescript/), a comprehensive Typescript book.
