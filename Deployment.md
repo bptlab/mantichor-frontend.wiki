@@ -10,7 +10,7 @@ Both systems can be easily deployed using docker.
 
 # Mantichor share server
 
-The Mantichor share server should be deployed on a central server owned by the organization and accessible to all participants 
+The Mantichor share server should be deployed on a central server owned by the organization and accessible to all participants.
 
 ## docker stack
 
@@ -38,7 +38,7 @@ docker-compose up
 
 # Mantichor client
 
-For fast and easy setups, we chose to integrate the 
+The Mantichor client has to be set up for every participant locally. For fast and easy setups, we chose to integrate the tezos blockchain adapter as the standard blockchain adapter. If you wish to use another blockchain adapter with the frontend, change the compose file and adjust the ports accordingly.
 
 ## docker stack
 
