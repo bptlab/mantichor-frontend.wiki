@@ -3,7 +3,7 @@ Deploying Mantichor can be done easily using Docker.
 # Prerequisites
 - Docker (>=v1.25)
 
-# Deploy using Docker compose or stack command
+# Deploy Mantichor
 
 ## docker stack
 
