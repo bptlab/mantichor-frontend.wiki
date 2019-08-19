@@ -2,6 +2,8 @@
 
 [Deployment](https://github.com/bptlab/mantichor-frontend/wiki/Deployment)
 
+[Architecture](https://github.com/bptlab/mantichor-frontend/wiki/Architecture)
+
 ***
 
 Development
